@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aquiles Gonçalves | Curriculum</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+</head>
+<body>
+  <canvas id="particles-canvas"></canvas>
+  <div class="container">
+    <header>
+      <h1 class="glitch" data-text="Aquiles Gonçalves">Aquiles Gonçalves</h1>
+      <p class="subtitle">Desenvolvedor Web Visionário • Artista do Código • Criador de Experiências</p>
+    </header>
+
+    <section class="resumo floating">
+      <h2>Resumo</h2>
+      <p>Sou um criador digital que transforma caos em código. Minha missão é romper com o comum e entregar experiências insanas que desafiem a sanidade e encantem os sentidos.</p>
+    </section>
+
+    <section class="habilidades">
+      <h2>Habilidades</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="ri-html5-line skill-icon"></i>
+          <h3>HTML5</h3>
+        </div>
+        <div class="skill-card">
+          <i class="ri-css3-line skill-icon"></i>
+          <h3>CSS3</h3>
+        </div>
+        <div class="skill-card">
+          <i class="ri-javascript-line skill-icon"></i>
+          <h3>JavaScript</h3>
+        </div>
+        <div class="skill-card">
+          <i class="ri-cube-line skill-icon"></i>
+          <h3>Three.js</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="experiencia">
+      <h2>Experiência</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <strong>2025</strong>
+          <p>Lançamento da AG Studios, operada sozinho com sistema insano</p>
+        </div>
+        <div class="timeline-item">
+          <strong>2024</strong>
+          <p>Criação do portfólio interativo estilo Bachira</p>
+        </div>
+        <div class="timeline-item">
+          <strong>2023</strong>
+          <p>Desenvolvimento de um sistema de gerenciamento de estoque com PHP, MySQL e JavaScript</p>
+        </div>
+        <div class="timeline-item">
+          <strong>2022</strong>
+          <p>Primeiros passos como programador</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projetos">
+      <h2>Projetos Destaque</h2>
+      <div class="project-card">
+        <h3>Portfólio Pessoal</h3>
+        <p>Um site com animações insanas, visual glitch, e zona de experimentos com monstros digitais.</p>
+      </div>
+      <div class="project-card">
+        <h3>Site do Grupo Elementos</h3>
+        <p>Uma experiência digital caótica e futurista com Three.js, scroll animado e estética cyberpunk.</p>
+      </div>
+      <div class="project-card">
+        <h3>Organização Chitumenguino & Filhos</h3>
+        <p>Site massa e fixe para hospedaria, com identidade visual forte.</p>
+      </div>
+      <div class="project-card">
+        <h3>GrapX</h3>
+        <p>Um sistema de gerenciamento de estoque com PHP, MySQL e JavaScript, para lojas de roupas.</p>
+      </div>
+    </section>
+
+    <section class="contato floating">
+      <h2>Contato</h2>
+      <div class="contact-links">
+        <a href="mailto:keybachira242@gmail.com" class="social-link" target="_blank" rel="noopener noreferrer">
+          <i class="ri-mail-line"></i>
+        </a>
+        <a href="https://github.com/keybachira" class="social-link" target="_blank" rel="noopener noreferrer">
+          <i class="ri-github-line"></i>
+        </a>
+        <a href="https://www.instagram.com/aquiles_bachira/" class="social-link" target="_blank" rel="noopener noreferrer">
+          <i class="ri-instagram-line"></i>
+        </a>
+      </div>
+      <a href="#" class="button" onclick="downloadCV()">Baixar CV</a>
+    </section>
+  </div>
+
+  <script>
+    // Particle system setup
+    const canvas = document.getElementById('particles-canvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    class Particle {
+      constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.size = Math.random() * 2;
+        this.speedX = Math.random() * 3 - 1.5;
+        this.speedY = Math.random() * 3 - 1.5;
+      }
+
+      update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+
+        if (this.x > canvas.width) this.x = 0;
+        if (this.x < 0) this.x = canvas.width;
+        if (this.y > canvas.height) this.y = 0;
+        if (this.y < 0) this.y = canvas.height;
+      }
+
+      draw() {
+        ctx.fillStyle = 'rgba(77, 208, 255, 0.5)';
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function init() {
+      particles = [];
+      for (let i = 0; i < 100; i++) {
+        particles.push(new Particle());
+      }
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      
+      for (let particle of particles) {
+        particle.update();
+        particle.draw();
+      }
+
+      requestAnimationFrame(animate);
+    }
+
+    init();
+    animate();
+
+    // Page animations
+    anime({
+      targets: 'body',
+      opacity: [0, 1],
+      duration: 1000,
+      easing: 'easeInOutQuad'
+    });
+
+    anime({
+      targets: '.glitch',
+      opacity: [0, 1],
+      translateY: [50, 0],
+      duration: 1500,
+      delay: 300,
+      easing: 'easeOutExpo'
+    });
+
+    anime({
+      targets: '.subtitle',
+      opacity: [0, 1],
+      translateY: [20, 0],
+      duration: 1000,
+      delay: 800,
+      easing: 'easeOutExpo'
+    });
+
+    anime({
+      targets: 'section',
+      opacity: [0, 1],
+      translateY: [50, 0],
+      delay: anime.stagger(200, {start: 1000}),
+      duration: 1000,
+      easing: 'easeOutExpo'
+    });
+
+    // Skill cards hover effect
+    document.querySelectorAll('.skill-card').forEach(card => {
+      card.addEventListener('mouseenter', () => {
+        anime({
+          targets: card,
+          scale: 1.1,
+          duration: 300,
+          easing: 'easeOutElastic(1, .5)'
+        });
+      });
+
+      card.addEventListener('mouseleave', () => {
+        anime({
+          targets: card,
+          scale: 1,
+          duration: 300,
+          easing: 'easeOutElastic(1, .5)'
+        });
+      });
+    });
+
+    // Glitch effect
+    setInterval(() => {
+      anime({
+        targets: '.glitch',
+        translateX: [
+          { value: 3, duration: 100, delay: 0 },
+          { value: -3, duration: 100, delay: 0 },
+          { value: 0, duration: 100, delay: 0 }
+        ],
+        translateY: [
+          { value: -3, duration: 100, delay: 100 },
+          { value: 3, duration: 100, delay: 100 },
+          { value: 0, duration: 100, delay: 100 }
+        ],
+        easing: 'steps(1)',
+        loop: false
+      });
+    }, 3000);
+
+    function downloadCV() {
+          // Path to your CV file
+// Create PDF from current webpage content
+const element = document.body;
+html2pdf()
+  .set({
+    margin: 1,
+    filename: 'aquiles_goncalves_cv.pdf',
+    image: { type: 'jpeg', quality: 0.98 },
+    html2canvas: { scale: 2, useCORS: true },
+    jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+  })
+  .from(element)
+  .save();
+        }
+  </script>
+</body>
+</html>
