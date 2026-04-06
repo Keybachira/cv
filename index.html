@@ -3,265 +3,294 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aquiles Gonçalves | Curriculum</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
-  <link rel="manifest" href="site.webmanifest">
+  <title>Aquiles Gonçalves — CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <canvas id="particles-canvas"></canvas>
-  <div class="container">
-    <header>
-      <h1 class="glitch" data-text="Aquiles Gonçalves">Aquiles Gonçalves</h1>
-      <p class="subtitle">Desenvolvedor Web Visionário • Artista do Código • Criador de Experiências</p>
+
+  <!-- Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Background canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="page">
+
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+      <div class="header-tag">Curriculum Vitae · 2025</div>
+      <h1 class="name">
+        Aquiles
+        <span class="name-line2"><span class="name-accent" data-text="Gonçalves">Gonçalves</span></span>
+      </h1>
+      <div class="role-line">
+        <span class="role-pill">Web Developer</span>
+        <span class="role-pill">Creative Coder</span>
+        <span class="role-pill">UI/UX Builder</span>
+        <span class="role-pill">Bachira</span>
+      </div>
+      <div class="header-bottom">
+        <p class="header-desc">
+          Criador digital baseado em <strong>Luanda, Angola</strong>. Transformo ideias caóticas em
+          experiências visuais que <strong>quebram o padrão</strong>. Não construo websites —
+          construo <em>universos interativos</em>.
+        </p>
+        <div class="scroll-hint">Scroll</div>
+      </div>
     </header>
 
-    <section class="resumo floating">
-      <h2>Resumo</h2>
-      <p>Sou um criador digital que transforma caos em código. Minha missão é romper com o comum e entregar experiências insanas que desafiem a sanidade e encantem os sentidos.</p>
-    </section>
-
-    <section class="habilidades">
-      <h2>Habilidades</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <i class="ri-html5-line skill-icon"></i>
-          <h3>HTML5</h3>
-        </div>
-        <div class="skill-card">
-          <i class="ri-css3-line skill-icon"></i>
-          <h3>CSS3</h3>
-        </div>
-        <div class="skill-card">
-          <i class="ri-javascript-line skill-icon"></i>
-          <h3>JavaScript</h3>
-        </div>
-        <div class="skill-card">
-          <i class="ri-cube-line skill-icon"></i>
-          <h3>Three.js</h3>
+    <!-- ========== SOBRE ========== -->
+    <section class="section reveal">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">Sobre</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <p class="about-text">
+          Tenho <strong>17 anos</strong> e comecei a programar em <em>2022</em> — e desde então não parei mais.
+          Trabalho na <strong>7sete Technology</strong>, estou a construir a minha própria startup
+          (<em>AG Studios</em>) e tenho outros vários projetos pessoais em curso.<br><br>
+          Inspiro-me no estilo único do <strong>Bachira</strong>: criatividade selvagem, instinto puro,
+          e a coragem de jogar de um jeito que ninguém espera. É assim que encaro o código.
+        </p>
+        <div class="about-stats">
+          <div class="stat-box reveal">
+            <div class="stat-num">4<span>+</span></div>
+            <div class="stat-label">Anos a codar</div>
+          </div>
+          <div class="stat-box reveal">
+            <div class="stat-num">6<span>+</span></div>
+            <div class="stat-label">Projetos entregues</div>
+          </div>
+          <div class="stat-box reveal">
+            <div class="stat-num">1<span>ː1</span></div>
+            <div class="stat-label">AG Studios</div>
+          </div>
+          <div class="stat-box reveal">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">Ideias por dia</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="experiencia">
-      <h2>Experiência</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <strong>2025</strong>
-          <p>Lançamento da AG Studios, operada sozinho com sistema insano</p>
+    <!-- ========== HABILIDADES ========== -->
+    <section class="section reveal">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Habilidades</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-group reveal">
+          <div class="skill-group-title">Core · Front-End</div>
+          <div class="skill-tags">
+            <span class="skill-tag highlight">HTML5</span>
+            <span class="skill-tag highlight">CSS3</span>
+            <span class="skill-tag highlight">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Responsive Design</span>
+          </div>
         </div>
-        <div class="timeline-item">
-          <strong>2024</strong>
-          <p>Criação do portfólio interativo estilo Bachira</p>
+        <div class="skill-group reveal">
+          <div class="skill-group-title">Frameworks · Libraries</div>
+          <div class="skill-tags">
+            <span class="skill-tag highlight">React</span>
+            <span class="skill-tag highlight">Next.js</span>
+            <span class="skill-tag highlight">Three.js</span>
+            <span class="skill-tag">Anime.js</span>
+            <span class="skill-tag">GSAP</span>
+          </div>
         </div>
-        <div class="timeline-item">
-          <strong>2023</strong>
-          <p>Desenvolvimento de um sistema de gerenciamento de estoque com PHP, MySQL e JavaScript</p>
+        <div class="skill-group reveal">
+          <div class="skill-group-title">Back-End · Dados</div>
+          <div class="skill-tags">
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Supabase</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">REST APIs</span>
+          </div>
         </div>
-        <div class="timeline-item">
-          <strong>2022</strong>
-          <p>Primeiros passos como programador</p>
+        <div class="skill-group reveal">
+          <div class="skill-group-title">Ferramentas · Outros</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git / GitHub</span>
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">SEO Básico</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="projetos">
-      <h2>Projetos Destaque</h2>
-      <div class="project-card">
-        <h3>Portfólio Pessoal</h3>
-        <p>Um site com animações insanas, visual glitch, e zona de experimentos com monstros digitais.</p>
+    <!-- ========== EXPERIÊNCIA ========== -->
+    <section class="section reveal">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Experiência</h2>
+        <div class="section-line"></div>
       </div>
-      <div class="project-card">
-        <h3>Site do Grupo Elementos</h3>
-        <p>Uma experiência digital caótica e futurista com Three.js, scroll animado e estética cyberpunk.</p>
-      </div>
-      <div class="project-card">
-        <h3>Organização Chitumenguino & Filhos</h3>
-        <p>Site massa e fixe para hospedaria, com identidade visual forte.</p>
-      </div>
-      <div class="project-card">
-        <h3>GrapX</h3>
-        <p>Um sistema de gerenciamento de estoque com PHP, MySQL e JavaScript, para lojas de roupas.</p>
+      <div class="exp-list">
+        <div class="exp-item">
+          <div class="exp-year">2025 — Atual</div>
+          <div class="exp-line"></div>
+          <div class="exp-content">
+            <div class="exp-title">Programador Web · 7sete Technology</div>
+            <p class="exp-desc">Desenvolvimento de soluções web para clientes empresariais. Criação de interfaces modernas, integração de APIs e manutenção de sistemas internos.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-year">2025</div>
+          <div class="exp-line"></div>
+          <div class="exp-content">
+            <div class="exp-title">Fundador · AG Studios</div>
+            <p class="exp-desc">Lançamento do estúdio digital pessoal, operado de forma independente. Desenvolvimento de projectos criativos e identidades visuais para marcas e startups.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-year">2024</div>
+          <div class="exp-line"></div>
+          <div class="exp-content">
+            <div class="exp-title">Portfólio Interativo · Projecto Pessoal</div>
+            <p class="exp-desc">Criação de portfólio estilo Bachira com animações insanas, efeitos glitch, cursor personalizado e zona de experimentos visuais com Three.js.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-year">2023</div>
+          <div class="exp-line"></div>
+          <div class="exp-content">
+            <div class="exp-title">Sistema GrapX · Full Stack</div>
+            <p class="exp-desc">Desenvolvimento completo de sistema de gestão de inventário para lojas de roupa, com PHP, MySQL e JavaScript. Primeiro projecto full stack com cliente real.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-year">2022</div>
+          <div class="exp-line"></div>
+          <div class="exp-content">
+            <div class="exp-title">Início · HTML & CSS</div>
+            <p class="exp-desc">Primeiros passos como programador. Construção dos fundamentos em HTML, CSS e JavaScript. O começo de tudo.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="contato floating">
-      <h2>Contato</h2>
-      <div class="contact-links">
-        <a href="mailto:keybachira242@gmail.com" class="social-link" target="_blank" rel="noopener noreferrer">
-          <i class="ri-mail-line"></i>
+    <!-- ========== PROJECTOS ========== -->
+    <section class="section reveal">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Projectos</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Featured -->
+        <div class="project-card featured reveal">
+          <div class="project-left">
+            <div class="big-num">01</div>
+          </div>
+          <div class="project-right">
+            <div class="project-number">DESTAQUE — 2025</div>
+            <div class="project-title">Flowty</div>
+            <p class="project-desc">Plataforma de distribuição, descoberta e streaming musical focada em conectar artistas africanos com audiências globais. Brand identity completa, arquitectura Next.js + Supabase.</p>
+            <div class="project-tags">
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">Supabase</span>
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">Tailwind</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-number">02</div>
+          <div class="project-title">Portfólio Pessoal</div>
+          <p class="project-desc">Site com visual glitch, cursor personalizado, animações three.js e zona de experiências digitais. Identidade total estilo Bachira.</p>
+          <div class="project-tags">
+            <span class="project-tag">Three.js</span>
+            <span class="project-tag">Anime.js</span>
+            <span class="project-tag">CSS Avançado</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-number">03</div>
+          <div class="project-title">Grupo Elementos</div>
+          <p class="project-desc">Experiência digital futurista com Three.js, scroll animado e estética cyberpunk. Site vitrina para o grupo com identidade visual forte e imersiva.</p>
+          <div class="project-tags">
+            <span class="project-tag">Three.js</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">GSAP</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-number">04</div>
+          <div class="project-title">GrapX · Gestão de Inventário</div>
+          <p class="project-desc">Sistema completo para lojas de roupa: controlo de stock, gestão de vendas, relatórios automáticos. Stack PHP + MySQL + JS.</p>
+          <div class="project-tags">
+            <span class="project-tag">PHP</span>
+            <span class="project-tag">MySQL</span>
+            <span class="project-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-number">05</div>
+          <div class="project-title">Chitumenguino & Filhos</div>
+          <p class="project-desc">Site profissional para hospedaria angolana com identidade visual forte, design responsivo e experiência de utilizador pensada para conversão.</p>
+          <div class="project-tags">
+            <span class="project-tag">HTML/CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">Responsive</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section class="section reveal">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2 class="section-title">Contacto</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-section">
+        <div class="contact-big">
+          Vamos construir<br>
+          <span class="line-accent">algo insano</span> juntos.
+        </div>
+        <div class="contact-links">
+          <a href="mailto:keybachira242@gmail.com" class="contact-link">
+            <i class="ri-mail-line"></i> keybachira242@gmail.com
+          </a>
+          <a href="https://github.com/keybachira" class="contact-link" target="_blank">
+            <i class="ri-github-line"></i> github.com/keybachira
+          </a>
+          <a href="https://www.instagram.com/aquiles_bachira/" class="contact-link" target="_blank">
+            <i class="ri-instagram-line"></i> @aquiles_bachira
+          </a>
+        </div>
+        <a href="javascript:window.print()" class="btn-primary">
+          <i class="ri-download-2-line"></i> Baixar CV
         </a>
-        <a href="https://github.com/keybachira" class="social-link" target="_blank" rel="noopener noreferrer">
-          <i class="ri-github-line"></i>
-        </a>
-        <a href="https://www.instagram.com/aquiles_bachira/" class="social-link" target="_blank" rel="noopener noreferrer">
-          <i class="ri-instagram-line"></i>
-        </a>
       </div>
-      <a href="#" class="button" onclick="downloadCV()">Baixar CV</a>
     </section>
+
+    <!-- FOOTER -->
+    <div class="footer-line">
+      <span class="footer-copy">© 2025 Aquiles Gonçalves · Luanda, Angola</span>
+      <span class="footer-mark">AG STUDIOS</span>
+    </div>
+
   </div>
-
-  <script>
-    // Particle system setup
-    const canvas = document.getElementById('particles-canvas');
-    const ctx = canvas.getContext('2d');
-    let particles = [];
-
-    function resizeCanvas() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
-
-    window.addEventListener('resize', resizeCanvas);
-    resizeCanvas();
-
-    class Particle {
-      constructor() {
-        this.x = Math.random() * canvas.width;
-        this.y = Math.random() * canvas.height;
-        this.size = Math.random() * 2;
-        this.speedX = Math.random() * 3 - 1.5;
-        this.speedY = Math.random() * 3 - 1.5;
-      }
-
-      update() {
-        this.x += this.speedX;
-        this.y += this.speedY;
-
-        if (this.x > canvas.width) this.x = 0;
-        if (this.x < 0) this.x = canvas.width;
-        if (this.y > canvas.height) this.y = 0;
-        if (this.y < 0) this.y = canvas.height;
-      }
-
-      draw() {
-        ctx.fillStyle = 'rgba(77, 208, 255, 0.5)';
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-        ctx.fill();
-      }
-    }
-
-    function init() {
-      particles = [];
-      for (let i = 0; i < 100; i++) {
-        particles.push(new Particle());
-      }
-    }
-
-    function animate() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      
-      for (let particle of particles) {
-        particle.update();
-        particle.draw();
-      }
-
-      requestAnimationFrame(animate);
-    }
-
-    init();
-    animate();
-
-    // Page animations
-    anime({
-      targets: 'body',
-      opacity: [0, 1],
-      duration: 1000,
-      easing: 'easeInOutQuad'
-    });
-
-    anime({
-      targets: '.glitch',
-      opacity: [0, 1],
-      translateY: [50, 0],
-      duration: 1500,
-      delay: 300,
-      easing: 'easeOutExpo'
-    });
-
-    anime({
-      targets: '.subtitle',
-      opacity: [0, 1],
-      translateY: [20, 0],
-      duration: 1000,
-      delay: 800,
-      easing: 'easeOutExpo'
-    });
-
-    anime({
-      targets: 'section',
-      opacity: [0, 1],
-      translateY: [50, 0],
-      delay: anime.stagger(200, {start: 1000}),
-      duration: 1000,
-      easing: 'easeOutExpo'
-    });
-
-    // Skill cards hover effect
-    document.querySelectorAll('.skill-card').forEach(card => {
-      card.addEventListener('mouseenter', () => {
-        anime({
-          targets: card,
-          scale: 1.1,
-          duration: 300,
-          easing: 'easeOutElastic(1, .5)'
-        });
-      });
-
-      card.addEventListener('mouseleave', () => {
-        anime({
-          targets: card,
-          scale: 1,
-          duration: 300,
-          easing: 'easeOutElastic(1, .5)'
-        });
-      });
-    });
-
-    // Glitch effect
-    setInterval(() => {
-      anime({
-        targets: '.glitch',
-        translateX: [
-          { value: 3, duration: 100, delay: 0 },
-          { value: -3, duration: 100, delay: 0 },
-          { value: 0, duration: 100, delay: 0 }
-        ],
-        translateY: [
-          { value: -3, duration: 100, delay: 100 },
-          { value: 3, duration: 100, delay: 100 },
-          { value: 0, duration: 100, delay: 100 }
-        ],
-        easing: 'steps(1)',
-        loop: false
-      });
-    }, 3000);
-
-    function downloadCV() {
-          // Path to your CV file
-// Create PDF from current webpage content
-const element = document.body;
-html2pdf()
-  .set({
-    margin: 1,
-    filename: 'aquiles_goncalves_cv.pdf',
-    image: { type: 'jpeg', quality: 0.98 },
-    html2canvas: { scale: 2, useCORS: true },
-    jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
-  })
-  .from(element)
-  .save();
-        }
-  </script>
+<script src="main.js"></script>
 </body>
 </html>
