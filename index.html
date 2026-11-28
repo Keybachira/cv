@@ -1,297 +1,128 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aquiles Gonçalves — CV</title>
-  <link rel="shortcut icon" href="/cv/favicon/favicon.ico" type="image/x-icon">
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet">
+  <title>Aquiles Gonçalves — Desenvolvedor Full Stack</title>
+  <meta name="description" content="CV de Aquiles Gonçalves, Desenvolvedor Full Stack em Benguela, Angola.">
+  <meta name="theme-color" content="#1f5fff">
+  <link rel="icon" href="favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
+  <link rel="manifest" href="favicon/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Cursor -->
-  <div id="cursor"></div>
-  <div id="cursor-ring"></div>
+  <main class="sheet">
 
-  <!-- Background canvas -->
-  <canvas id="bg-canvas"></canvas>
-
-  <div class="page">
-
-    <!-- ========== HEADER ========== -->
-    <header class="header">
-      <div class="header-tag">Curriculum Vitae · 2026</div>
-      <h1 class="name">
-        Aquiles
-        <span class="name-line2"><span class="name-accent" data-text="Gonçalves">Gonçalves</span></span>
-      </h1>
-      <div class="role-line">
-        <span class="role-pill">Web Developer</span>
-        <span class="role-pill">Creative Coder</span>
-        <span class="role-pill">UI/UX Builder</span>
-        <span class="role-pill">Bachira</span>
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="head">
+      <div class="head-id">
+        <p class="eyebrow">Desenvolvedor Full Stack</p>
+        <h1 class="name">Aquiles<br>Gonçalves</h1>
       </div>
-      <div class="header-bottom">
-        <p class="header-desc">
-          Criador digital baseado em <strong>Benguela, Angola</strong>. Transformo ideias caóticas em
-          experiências visuais que <strong>quebram o padrão</strong>. Não construo websites —
-          construo <em>universos interativos</em>.
-        </p>
-        <div class="scroll-hint">Scroll</div>
-      </div>
+
+      <address class="contacts">
+        <a href="mailto:keybachira242@gmail.com">keybachira242@gmail.com</a>
+        <span class="phones">
+          <a href="tel:+244956519417">+244 956 519 417</a> · <a href="tel:+244922727863">+244 922 727 863</a>
+        </span>
+        <a href="https://aquiles-bachira.vercel.app" target="_blank" rel="noopener">aquiles-bachira.vercel.app</a>
+        <a class="accent" href="https://github.com/keybachira" target="_blank" rel="noopener">github.com/keybachira</a>
+        <a href="https://linkedin.com/in/aquiles-bachira-03993a414" target="_blank" rel="noopener">linkedin.com/in/aquiles-bachira-03993a414</a>
+        <span class="muted">Benguela, Angola</span>
+      </address>
     </header>
 
-    <!-- ========== SOBRE ========== -->
-    <section class="section reveal">
-      <div class="section-header">
-        <span class="section-num">01</span>
-        <h2 class="section-title">Sobre</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="about-grid">
-        <p class="about-text">
-          Tenho <strong>17 anos</strong> e comecei a programar em <em>2022</em> — e desde então não parei mais.
-          Trabalho na <strong>7sete Technology</strong>, estou a construir a minha própria startup
-          (<em>AG Studios</em>) e tenho outros vários projetos pessoais em curso.<br><br>
-          Inspiro-me no estilo único do <strong>Bachira</strong>: criatividade selvagem, instinto puro,
-          e a coragem de jogar de um jeito que ninguém espera. É assim que encaro o código.
-        </p>
-        <div class="about-stats">
-          <div class="stat-box reveal">
-            <div class="stat-num">4<span>+</span></div>
-            <div class="stat-label">Anos a codar</div>
-          </div>
-          <div class="stat-box reveal">
-            <div class="stat-num">6<span>+</span></div>
-            <div class="stat-label">Projetos entregues</div>
-          </div>
-          <div class="stat-box reveal">
-            <div class="stat-num">1<span>ː1</span></div>
-            <div class="stat-label">AG Studios</div>
-          </div>
-          <div class="stat-box reveal">
-            <div class="stat-num">∞</div>
-            <div class="stat-label">Ideias por dia</div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <div class="body">
 
-    <!-- ========== HABILIDADES ========== -->
-    <section class="section reveal">
-      <div class="section-header">
-        <span class="section-num">02</span>
-        <h2 class="section-title">Habilidades</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="skills-layout">
-        <div class="skill-group reveal">
-          <div class="skill-group-title">Core · Front-End</div>
-          <div class="skill-tags">
-            <span class="skill-tag highlight">HTML5</span>
-            <span class="skill-tag highlight">CSS3</span>
-            <span class="skill-tag highlight">JavaScript</span>
-            <span class="skill-tag">TypeScript</span>
-            <span class="skill-tag">Tailwind CSS</span>
-            <span class="skill-tag">Responsive Design</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <div class="skill-group-title">Frameworks · Libraries</div>
-          <div class="skill-tags">
-            <span class="skill-tag highlight">React</span>
-            <span class="skill-tag highlight">Next.js</span>
-            <span class="skill-tag highlight">Three.js</span>
-            <span class="skill-tag">Anime.js</span>
-            <span class="skill-tag">GSAP</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <div class="skill-group-title">Back-End · Dados</div>
-          <div class="skill-tags">
-            <span class="skill-tag">PHP</span>
-            <span class="skill-tag">MySQL</span>
-            <span class="skill-tag">Supabase</span>
-            <span class="skill-tag">Node.js</span>
-            <span class="skill-tag">REST APIs</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <div class="skill-group-title">Ferramentas · Outros</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Git / GitHub</span>
-            <span class="skill-tag">Figma</span>
-            <span class="skill-tag">VS Code</span>
-            <span class="skill-tag">Linux</span>
-            <span class="skill-tag">SEO Básico</span>
-          </div>
-        </div>
-      </div>
-    </section>
+      <!-- ========== COLUNA PRINCIPAL ========== -->
+      <div class="main">
 
-    <!-- ========== EXPERIÊNCIA ========== -->
-    <section class="section reveal">
-      <div class="section-header">
-        <span class="section-num">03</span>
-        <h2 class="section-title">Experiência</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="exp-list">
-        <div class="exp-item">
-          <div class="exp-year">2026 — Atual</div>
-          <div class="exp-line"></div>
-          <div class="exp-content">
-            <div class="exp-title">Programador Web · 7sete Technology</div>
-            <p class="exp-desc">Desenvolvimento de soluções web para clientes empresariais. Criação de interfaces modernas, integração de APIs e manutenção de sistemas internos.</p>
-          </div>
-        </div>
-        <div class="exp-item">
-          <div class="exp-year">2025</div>
-          <div class="exp-line"></div>
-          <div class="exp-content">
-            <div class="exp-title">Fundador · AG Studios</div>
-            <p class="exp-desc">Lançamento do estúdio digital pessoal, operado de forma independente. Desenvolvimento de projectos criativos e identidades visuais para marcas e startups.</p>
-          </div>
-        </div>
-        <div class="exp-item">
-          <div class="exp-year">2024</div>
-          <div class="exp-line"></div>
-          <div class="exp-content">
-            <div class="exp-title">Portfólio Interativo · Projecto Pessoal</div>
-            <p class="exp-desc">Criação de portfólio estilo Bachira com animações insanas, efeitos glitch, cursor personalizado e zona de experimentos visuais com Three.js.</p>
-          </div>
-        </div>
-        <div class="exp-item">
-          <div class="exp-year">2023</div>
-          <div class="exp-line"></div>
-          <div class="exp-content">
-            <div class="exp-title">Sistema GrapX · Full Stack</div>
-            <p class="exp-desc">Desenvolvimento completo de sistema de gestão de inventário para lojas de roupa, com PHP, MySQL e JavaScript. Primeiro projecto full stack com cliente real.</p>
-          </div>
-        </div>
-        <div class="exp-item">
-          <div class="exp-year">2022</div>
-          <div class="exp-line"></div>
-          <div class="exp-content">
-            <div class="exp-title">Início · HTML & CSS</div>
-            <p class="exp-desc">Primeiros passos como programador. Construção dos fundamentos em HTML, CSS e JavaScript. O começo de tudo.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+        <section class="block">
+          <h2 class="title">Perfil Profissional</h2>
+          <p class="lead">
+            Desenvolvedor Full Stack com experiência prática no desenvolvimento e manutenção de aplicações web e
+            soluções digitais. Trabalha na implementação de interfaces, funcionalidades de Back-end, integração de
+            APIs e bases de dados. Utiliza tecnologias modernas para transformar necessidades em soluções
+            funcionais, com foco na qualidade do código, resolução de problemas e evolução contínua.
+          </p>
+        </section>
 
-    <!-- ========== PROJECTOS ========== -->
-    <section class="section reveal">
-      <div class="section-header">
-        <span class="section-num">04</span>
-        <h2 class="section-title">Projectos</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="projects-grid">
-
-        <!-- Featured -->
-        <div class="project-card featured reveal">
-          <div class="project-left">
-            <div class="big-num">01</div>
-          </div>
-          <div class="project-right">
-            <div class="project-number">DESTAQUE — 2026</div>
-            <div class="project-title">Flowty</div>
-            <p class="project-desc">Plataforma de distribuição, descoberta e streaming musical focada em conectar artistas africanos com audiências globais. Brand identity completa, arquitectura Next.js + Supabase.</p>
-            <div class="project-tags">
-              <span class="project-tag">Next.js</span>
-              <span class="project-tag">Supabase</span>
-              <span class="project-tag">TypeScript</span>
-              <span class="project-tag">Tailwind</span>
+        <section class="block">
+          <h2 class="title">Experiência Profissional</h2>
+          <article class="job">
+            <div class="job-top">
+              <h3>Desenvolvedor Full Stack</h3>
+              <time class="job-date" datetime="2026-01-20">20 jan 2026 – Presente</time>
             </div>
-          </div>
-        </div>
+            <p class="job-company"><strong>7Sete Technology</strong> · Benguela, Angola</p>
+            <ul class="list">
+              <li>Desenvolvimento de aplicações web e interfaces administrativas.</li>
+              <li>Implementação e manutenção de funcionalidades Front-end e Back-end.</li>
+              <li>Desenvolvimento e integração de APIs.</li>
+              <li>Gestão e integração de bases de dados.</li>
+              <li>Colaboração na implementação de soluções digitais para necessidades empresariais.</li>
+            </ul>
+          </article>
+        </section>
 
-        <div class="project-card reveal">
-          <div class="project-number">02</div>
-          <div class="project-title">Portfólio Pessoal</div>
-          <p class="project-desc">Site com visual glitch, cursor personalizado, animações three.js e zona de experiências digitais. Identidade total estilo Bachira.</p>
-          <div class="project-tags">
-            <span class="project-tag">Three.js</span>
-            <span class="project-tag">Anime.js</span>
-            <span class="project-tag">CSS Avançado</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-number">03</div>
-          <div class="project-title">Grupo Elementos</div>
-          <p class="project-desc">Experiência digital futurista com Three.js, scroll animado e estética cyberpunk. Site vitrina para o grupo com identidade visual forte e imersiva.</p>
-          <div class="project-tags">
-            <span class="project-tag">Three.js</span>
-            <span class="project-tag">JavaScript</span>
-            <span class="project-tag">GSAP</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-number">04</div>
-          <div class="project-title">GrapX · Gestão de Inventário</div>
-          <p class="project-desc">Sistema completo para lojas de roupa: controlo de stock, gestão de vendas, relatórios automáticos. Stack PHP + MySQL + JS.</p>
-          <div class="project-tags">
-            <span class="project-tag">PHP</span>
-            <span class="project-tag">MySQL</span>
-            <span class="project-tag">JavaScript</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-number">05</div>
-          <div class="project-title">Chitumenguino & Filhos</div>
-          <p class="project-desc">Site profissional para hospedaria angolana com identidade visual forte, design responsivo e experiência de utilizador pensada para conversão.</p>
-          <div class="project-tags">
-            <span class="project-tag">HTML/CSS</span>
-            <span class="project-tag">JavaScript</span>
-            <span class="project-tag">Responsive</span>
-          </div>
-        </div>
+        <section class="block">
+          <h2 class="title">Formação Académica</h2>
+          <h3 class="edu-name">Técnico de Gestão de Sistemas Informáticos (TGSI)</h3>
+          <p class="muted">IMPIB — Benguela · 13.ª classe</p>
+        </section>
 
       </div>
-    </section>
 
-    <!-- ========== CONTATO ========== -->
-    <section class="section reveal">
-      <div class="section-header">
-        <span class="section-num">05</span>
-        <h2 class="section-title">Contacto</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="contact-section">
-        <div class="contact-big">
-          Vamos construir<br>
-          <span class="line-accent">algo insano</span> juntos.
-        </div>
-        <div class="contact-links">
-          <a href="mailto:keybachira242@gmail.com" class="contact-link">
-            <i class="ri-mail-line"></i> keybachira242@gmail.com
-          </a>
-          <a href="https://github.com/keybachira" class="contact-link" target="_blank">
-            <i class="ri-github-line"></i> github.com/keybachira
-          </a>
-          <a href="https://www.instagram.com/aquiles_bachira/" class="contact-link" target="_blank">
-            <i class="ri-instagram-line"></i> @aquiles_bachira
-          </a>
-        </div>
-        <a href="javascript:window.print()" class="btn-primary">
-          <i class="ri-download-2-line"></i> Baixar CV
-        </a>
-      </div>
-    </section>
+      <!-- ========== BARRA LATERAL ========== -->
+      <aside class="side">
 
-    <!-- FOOTER -->
-    <div class="footer-line">
-      <span class="footer-copy">© 2026 Aquiles Gonçalves · Benguela, Angola</span>
-      <span class="footer-mark">AG STUDIOS / Elemento</span>
+        <img class="photo" src="photo.jpg" width="200" height="200" alt="Retrato de Aquiles Gonçalves">
+
+        <section class="block">
+          <h2 class="title title-plain">Competências Técnicas</h2>
+
+          <dl class="skills">
+            <dt>Front-end</dt>
+            <dd>HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS</dd>
+
+            <dt>Back-end</dt>
+            <dd>Node.js, PHP</dd>
+
+            <dt>Bases de dados e serviços</dt>
+            <dd>MySQL, PostgreSQL, Supabase</dd>
+
+            <dt>Mobile</dt>
+            <dd>React Native, Expo, Flutter, Dart</dd>
+
+            <dt>Ferramentas</dt>
+            <dd>Git, GitHub</dd>
+          </dl>
+        </section>
+
+        <section class="block">
+          <h2 class="title title-plain">Idiomas</h2>
+          <ul class="langs">
+            <li><strong>Português</strong><span>Fluente</span></li>
+            <li><strong>Inglês</strong><span>Básico</span></li>
+          </ul>
+        </section>
+
+      </aside>
     </div>
+  </main>
 
-  </div>
-<script src="main.js"></script>
+  <button class="print-btn" type="button" id="printBtn" aria-label="Descarregar CV em PDF">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+    <span>Descarregar PDF</span>
+  </button>
+
+  <script src="main.js"></script>
 </body>
 </html>
