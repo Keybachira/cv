@@ -1,1 +1,32 @@
-{"name":"","short_name":"","icons":[{"src":"/android-chrome-192x192.png","sizes":"192x192","type":"image/png"},{"src":"/android-chrome-512x512.png","sizes":"512x512","type":"image/png"}],"theme_color":"#ffffff","background_color":"#ffffff","display":"standalone"}
+{
+  "name": "Aquiles Gonçalves — CV",
+  "short_name": "Aquiles CV",
+  "description": "CV de Aquiles Gonçalves, desenvolvedor Full Stack em Benguela, Angola. React, Next.js, Node.js, PHP e Supabase. Experiência na 7Sete Technology.",
+  "lang": "pt-PT",
+  "start_url": "../",
+  "scope": "../",
+  "id": "../",
+  "display": "standalone",
+  "theme_color": "#1f5fff",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
