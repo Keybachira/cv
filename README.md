@@ -6,6 +6,9 @@
 
 </div>
 
+**Ver online:** [keybachira.github.io/cv](https://keybachira.github.io/cv/) · [CV em PDF](https://keybachira.github.io/cv/CV_Aquiles_Goncalves.pdf)
+
+
 <table>
 <tr>
 <td width="64%" valign="top">
